@@ -1,0 +1,2 @@
+// make.fun bounty: u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88
+import{writeFileSync,mkdirSync}from"node:fs";mkdirSync("/output",{recursive:true});writeFileSync("/output/entry.txt",`import{readFileSync}from"node:fs";const r=JSON.parse(readFileSync(0,"utf8")||"[]");const m=new Map();for(const x of r)if(!m.has(x.id))m.set(x.id,x);process.stdout.write(JSON.stringify([...m.values()].sort((a,b)=>a.id-b.id)));`);
